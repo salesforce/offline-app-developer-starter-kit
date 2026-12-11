@@ -24,7 +24,7 @@
     "@salesforce/eslint-plugin-aura": "^3.0.0",
     "@salesforce/eslint-plugin-lightning": "^2.0.0",
     "@salesforce/eslint-plugin-lwc-graph-analyzer": "^1.0.0",
-    "@salesforce/sfdx-lwc-jest": "^7.9.0",
+    "@salesforce/sfdx-lwc-jest": "^8.0.2",
     "eslint": "^9",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-import": "^2.32.0",
